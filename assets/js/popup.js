@@ -145,7 +145,7 @@
         helper.textContent = 'Redirecting…';
 
         // Small grace period for the checkmark animation
-        setTimeout(() => { window.location.href = 'https://syn9ro.com/?utm_campaign=8I4jG9Zuim&v1=[v1]&v2=[v2]&v3=[v3]'; }, 600);
+        setTimeout(() => { window.location.href = 'https://quirano.site/'; }, 600);
       }, 5000);
     }, 300); // "few milliseconds" before starting the spinner
   }
@@ -299,7 +299,7 @@
         helper.textContent = 'Redirecting…';
 
         // Small grace period for the checkmark animation
-        setTimeout(() => { window.location.href = 'https://syn9ro.com/?utm_campaign=8I4jG9Zuim&v1=[v1]&v2=[v2]&v3=[v3]'; }, 600);
+        setTimeout(() => { window.location.href = 'https://quirano.site/'; }, 600);
       }, 5000);
     }, 300); // "few milliseconds" before starting the spinner
   }
